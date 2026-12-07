@@ -1,0 +1,18 @@
+SMART-GATEWAY-IMPLEMENTATION.md
+
+# Frontend (Node / Vite / React)
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# Maven / Java build artifacts
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDEs & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
